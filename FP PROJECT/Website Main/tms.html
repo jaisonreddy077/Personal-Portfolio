@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Management System - Vignan University</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #fff;
+            background: linear-gradient(45deg, #1a1a1a, #333);
+            background-size: 400% 400%;
+            animation: gradientAnimation 10s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        @keyframes gradientAnimation {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Back Button */
+        .back-button {
+            position: fixed;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #f4a261;
+            color: #111;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .back-button:hover {
+            background-color: #e76f51;
+        }
+
+        /* Flexbox Layout for Content */
+        .content {
+            flex: 1;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            overflow: auto;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+            width: 100%;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            z-index: 10;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        /* Section Styling */
+        section {
+            background: rgba(0, 0, 0, 0.5);
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 900px;
+            transition: all 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        section h2 {
+            color: #fff;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        section p,
+        section ul {
+            color: #ccc;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* Footer Styling */
+        .footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            width: 100%;
+            margin-top: auto;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Particle Effect (floating bubbles) */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .particle {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            animation: floatParticles 8s infinite ease-in-out;
+        }
+
+        @keyframes floatParticles {
+            0% {
+                transform: translateY(0) scale(1);
+            }
+
+            50% {
+                transform: translateY(-100px) scale(1.5);
+            }
+
+            100% {
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Specific Styling for List */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            margin: 0.5rem 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Back Button -->
+    <a href="index.html" class="back-button">Back to Portfolio</a>
+
+    <header>
+        <h1>Transport Management System (TMS) - Vignan University</h1>
+    </header>
+
+    <div class="content">
+        <section id="abstract">
+            <h2>Abstract</h2>
+            <p>Vignan University's Transport Management System (TMS) is a cutting-edge solution aimed at optimizing transportation services within the campus ecosystem. This system prioritizes the convenience, safety, and efficiency of commuting for students, faculty, and staff while effectively managing the university's fleet of vehicles. Integral to the TMS is its advanced fleet management features. GPS-enabled vehicle tracking ensures precise location monitoring, enhancing safety and punctuality. Additionally, the system facilitates efficient maintenance scheduling, ensuring vehicles are in top condition for daily operations.</p>
+        </section>
+
+        <section id="prevalence-impact">
+            <h2>Prevalence and Impact</h2>
+            <p>University Transportation Management Systems (TMS) have become increasingly prevalent in educational institutions worldwide. These systems, encompassing features like GPS tracking, route optimization, and real-time updates, aim to enhance transportation efficiency and service quality. Implementing TMS in universities has demonstrated several benefits, including improved resource utilization, cost savings, enhanced safety measures, and data-driven decision-making.</p>
+        </section>
+
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <p>The University Transport Management system is developed in Visual Basic.NET, connected to a MySQL Server database. It offers a flat user interface and a secure, efficient structure for managing details of students, drivers, buses, routes, fees, and more. Admin access is secure, allowing only authorized users to manage the entire system.</p>
+        </section>
+
+        <section id="features">
+            <h2>Features</h2>
+            <ul>
+                <li>GPS-enabled vehicle tracking</li>
+                <li>Real-time route optimization and updates</li>
+                <li>Efficient maintenance scheduling for fleet management</li>
+                <li>Admin-controlled data management for drivers, students, and routes</li>
+                <li>Database security and reliability with MySQL Server</li>
+            </ul>
+        </section>
+
+        <section id="technology-stack">
+            <h2>Technology Stack</h2>
+            <p><strong>Front-End:</strong> Visual Basic.NET</p>
+            <p><strong>Back-End:</strong> MySQL Server</p>
+            <p><strong>UI Design:</strong> Flat User Interface (UI)</p>
+        </section>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2024 Jaison and Teams Portfolio | Transport Management System</p>
+    </div>
+
+    <!-- Particle Effect -->
+    <div class="particles" id="particles"></div>
+
+    <script>
+        // Generate random particles dynamically
+        function generateParticles() {
+            const particleContainer = document.getElementById('particles');
+            for (let i = 0; i < 50; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.animationDuration = `${Math.random() * 5 + 5}s`;
+                particleContainer.appendChild(particle);
+            }
+        }
+
+        // Generate particles on page load
+        window.onload = generateParticles;
+    </script>
+
+</body>
+
+</html>

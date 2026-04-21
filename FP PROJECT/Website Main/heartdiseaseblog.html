@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Diagnosis Using Machine Learning - Portfolio</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #f4f4f4;
+            background-color: #2c2c2c;
+        }
+
+        /* Back Button */
+        .back-button {
+            position: fixed;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #f4a261;
+            color: #111;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .back-button:hover {
+            background-color: #e76f51;
+        }
+
+        /* Header */
+        header {
+            background-color: #111;
+            color: #f4f4f4;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: lighter;
+        }
+
+        /* Main Section */
+        section {
+            padding: 2rem;
+            margin: auto;
+            max-width: 900px;
+            background-color: #333;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 3rem;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            color: #f4f4f4;
+            margin-bottom: 1rem;
+        }
+
+        section p {
+            font-size: 1.1rem;
+            color: #d1d1d1;
+            line-height: 1.8;
+        }
+
+        section ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        section ul li {
+            font-size: 1.1rem;
+            color: #d1d1d1;
+            margin-bottom: 1rem;
+        }
+
+        section ul li::before {
+            content: "✔️";
+            margin-right: 10px;
+            color: #f4a261;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #f4a261;
+            color: #111;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #e76f51;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #111;
+            color: #f4f4f4;
+            position: relative;
+            width: 100%;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+            margin-top: 3rem;
+        }
+
+        .footer p {
+            font-size: 1rem;
+            font-weight: lighter;
+            margin: 0;
+        }
+
+        /* Image Styling */
+        .blog-image {
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            section {
+                padding: 1.5rem;
+                margin: 1rem;
+            }
+
+            section h2 {
+                font-size: 1.6rem;
+            }
+
+            section p {
+                font-size: 1rem;
+            }
+
+            .cta-button {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Back Button -->
+    <a href="index.html" class="back-button">Back to Portfolio</a>
+
+    <!-- Header -->
+    <header>
+        <h1>Heart Disease Diagnosis Using Machine Learning</h1>
+        <p>Leveraging Data Science for Early Detection and Prevention</p>
+    </header>
+
+    <!-- Introduction Section -->
+    <section id="introduction">
+        <h2>Introduction</h2>
+        <p>Heart disease is one of the leading causes of death worldwide. Early diagnosis is crucial for improving patient outcomes, and machine learning can play a key role in this process. This project aims to predict the likelihood of heart disease based on various medical attributes using machine learning algorithms. It was developed as part of my previous semester coursework and is trained on the widely-used Heart Disease UCI dataset from Kaggle.</p>
+        <!-- Image for Introduction -->
+        <img src="assets/img/hearteffect.png" alt="Heart Disease Image" class="blog-image">
+    </section>
+
+    <!-- Objective Section -->
+    <section id="objective">
+        <h2>Objective</h2>
+        <p>The main goal of this project is to build a machine learning model that can predict the likelihood of heart disease based on clinical features such as age, cholesterol levels, resting blood pressure, chest pain type, and more. The model is designed to assist healthcare professionals in diagnosing heart disease early, which can lead to better treatment and improved patient outcomes.</p>
+        <!-- Image for Objective -->
+        <img src="assets/img/heart.png" alt="Objective Visualization" class="blog-image">
+    </section>
+
+    <!-- Dataset Section -->
+    <section id="dataset">
+        <h2>Dataset</h2>
+        <p>The project uses the **Heart Disease UCI dataset** from Kaggle, which contains data for 303 patients. Key features include:</p>
+        <ul>
+            <li>Age: The patient's age</li>
+            <li>Sex: Gender of the patient</li>
+            <li>Chest Pain Type: Type of chest pain (e.g., angina, non-anginal pain)</li>
+            <li>Resting Blood Pressure: Systolic blood pressure (mm Hg)</li>
+            <li>Serum Cholesterol: Cholesterol level in mg/dl</li>
+            <li>Fasting Blood Sugar: Fasting blood sugar greater than 120 mg/dl</li>
+            <li>Electrocardiographic Results: Electrocardiogram results</li>
+            <li>Maximum Heart Rate Achieved: Max heart rate during exercise</li>
+            <li>Oldpeak: Depression induced by exercise relative to rest</li>
+        </ul>
+        <!-- Image for Dataset -->
+        <img src="assets/img/hearteffect2.png" alt="Dataset Visualization" class="blog-image">
+    </section>
+
+    <!-- Methodology Section -->
+    <section id="methodology">
+        <h2>Methodology</h2>
+        <p>The machine learning pipeline for this project includes the following steps:</p>
+        <ul>
+            <li><strong>Data Preprocessing:</strong> Cleaning and preparing the dataset by handling missing values, encoding categorical features, and normalizing numerical features.</li>
+            <li><strong>Model Selection:</strong> I experimented with multiple models, including Logistic Regression, Random Forest, and Support Vector Machines (SVM), to determine the best-performing model for heart disease prediction.</li>
+            <li><strong>Model Evaluation:</strong> Cross-validation techniques were used to evaluate the models, and I chose the Random Forest model based on its high accuracy and recall.</li>
+            <li><strong>Deployment:</strong> The model was deployed as a web application, allowing users to input health parameters and get a prediction on whether they are at risk for heart disease.</li>
+        </ul>
+        <!-- Image for Methodology -->
+        <img src="assets/img/hearteffect3.png" alt="Methodology Diagram" class="blog-image">
+    </section>
+
+    <!-- Challenges Section -->
+    <section id="challenges">
+        <h2>Challenges Faced</h2>
+        <p>Throughout the project, I encountered several challenges:</p>
+        <ul>
+            <li><strong>Imbalanced Dataset:</strong> Most patients in the dataset did not have heart disease, leading to an imbalanced dataset. I used the SMOTE algorithm to balance the classes and improve the model's performance.</li>
+            <li><strong>Overfitting:</strong> Some models performed well on training data but struggled to generalize. I used cross-validation and hyperparameter tuning to mitigate this issue.</li>
+            <li><strong>Data Preprocessing:</strong> Handling missing data, encoding categorical variables, and scaling the numerical data required careful attention to detail to ensure the quality of the model.</li>
+        </ul>
+        <!-- Image for Challenges -->
+        <img src="assets/img/hearteffect4.png" alt="Challenges Faced" class="blog-image">
+    </section>
+
+    <!-- Results Section -->
+    <section id="results">
+        <h2>Results</h2>
+        <p>After training and evaluating multiple models, the Random Forest classifier performed the best, achieving an accuracy of **85%** and a recall of over **90%** for detecting heart disease. This indicates that the model can effectively predict heart disease in most cases and is suitable for deployment in healthcare environments.</p>
+        <!-- Image for Results -->
+        <img src="assets/img/hearteffect5.png" alt="Results Visualization" class="blog-image">
+    </section>
+
+    <!-- Conclusion Section -->
+    <section id="conclusion">
+        <h2>Conclusion</h2>
+        <p>This project successfully demonstrated how machine learning can be applied to predict heart disease using clinical data. By leveraging Random Forest, the model can assist healthcare providers in making more accurate and timely diagnoses, potentially improving patient outcomes. Moving forward, the project could be enhanced by incorporating additional features such as lifestyle factors or real-time health data from wearable devices.</p>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2024 Jaison and Teams Portfolio | All Rights Reserved.</p>
+    </div>
+
+</body>
+
+</html>

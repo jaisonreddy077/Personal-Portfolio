@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Email API Management System</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #f7f7f7;
+        margin: 0;
+        padding: 0;
+      }
+      .navbar {
+        background-color: #343a40;
+      }
+      .navbar-brand {
+        color: #fff;
+      }
+      .navbar-nav .nav-link {
+        color: #fff;
+      }
+      .section-title {
+        text-align: center;
+        margin: 40px 0;
+        font-size: 2rem;
+        font-weight: 600;
+      }
+      .email-api-section {
+        background-color: #fff;
+        padding: 60px 0;
+      }
+      .email-api-content {
+        margin-top: 40px;
+      }
+      .email-api-content h3 {
+        font-size: 1.8rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+      }
+      .email-api-content p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #333;
+      }
+      .email-api-content ul {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #333;
+        padding-left: 20px;
+      }
+      .email-api-content ul li {
+        margin-bottom: 10px;
+      }
+      .email-api-content img {
+        width: 100%;
+        margin-top: 20px;
+      }
+      .footer {
+        background-color: #343a40;
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+      }
+      .footer p {
+        margin: 0;
+      }
+    </style>
+  </head>
+  
+  <body>
+    <!-- Navbar (without Home, Portfolio, and Contact links) -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Jaison Reddy's Projects</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <!-- No other links here, just the brand -->
+        </div>
+      </div>
+    </nav>
+    
+    <!-- Email API Management Section -->
+    <section class="email-api-section" id="email-api">
+      <div class="container">
+        <h2 class="section-title">Email API Management System</h2>
+        
+        <!-- Overview and Key Features -->
+        <div class="row">
+          <div class="col-md-6">
+            <div class="email-api-content">
+              <h3>Project Overview</h3>
+              <p>The Email API Management System is a comprehensive solution designed to enable users to send, track, and manage emails effortlessly. With robust features such as customizable email templates, real-time analytics, and integration with third-party services, this system ensures efficient communication while reducing complexity. Whether you're handling marketing campaigns or transactional emails, this API provides an easy-to-use and scalable solution.</p>
+            </div>
+            <div class="email-api-content">
+              <h3>Key Features</h3>
+              <ul>
+                <li>Send and receive emails using multiple providers (SMTP, SendGrid, Mailgun, etc.).</li>
+                <li>Real-time email tracking and delivery analytics.</li>
+                <li>Customizable email templates for personalized communication.</li>
+                <li>Supports both plain text and HTML emails.</li>
+                <li>Easy API integration with other platforms.</li>
+                <li>Detailed logs and error handling for troubleshooting.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <img src="assets/img/emailapi.png" alt="Email API Overview" class="img-fluid">
+          </div>
+        </div>
+        
+        <!-- API Workflow -->
+        <div class="email-api-content">
+          <h3>How the Email API Works</h3>
+          <p>Once you integrate the Email API with your application, sending and managing emails becomes a simple task. Here’s how it works:</p>
+          <ol>
+            <li><strong>API Authentication:</strong> You authenticate with the email service provider using an API key.</li>
+            <li><strong>Create an Email:</strong> Compose an email using the provided API methods, including recipients, subject, and body content.</li>
+            <li><strong>Send the Email:</strong> Use a POST request to trigger the email send action.</li>
+            <li><strong>Track the Email:</strong> The system tracks delivery status, bounces, opens, and clicks.</li>
+            <li><strong>Analytics & Logs:</strong> Detailed logs and reports are available for analytics and troubleshooting.</li>
+          </ol>
+          <img src="assets/img/emailapi2.png" alt="API Workflow" class="img-fluid">
+        </div>
+
+        <!-- Benefits and Use Cases -->
+        <div class="email-api-content">
+          <h3>Benefits of Using the Email API</h3>
+          <ul>
+            <li><strong>Scalability:</strong> The Email API can scale as your business grows, handling thousands of emails with ease.</li>
+            <li><strong>Reliability:</strong> With multiple integrations, your emails are always delivered with minimal downtime.</li>
+            <li><strong>Automation:</strong> Easily automate email campaigns and notifications based on triggers or schedules.</li>
+            <li><strong>Cost-Effective:</strong> Save time and resources by automating your email delivery process.</li>
+          </ul>
+        </div>
+<!-- Additional Resources -->
+<div class="email-api-content">
+    <h3>Additional Resources</h3>
+    <p>To help you get started with the Email API, here are a few valuable resources:</p>
+    <ul>
+      <li><a href="https://sendgrid.com/docs/" target="_blank">SendGrid Documentation</a> - Comprehensive guide for using SendGrid's email API, including setup, integration, and best practices.</li>
+      <li><a href="https://www.mailgun.com/docs/" target="_blank">Mailgun Documentation</a> - Official documentation for Mailgun's email API, including features like tracking and sending bulk emails.</li>
+      <li><a href="https://www.twilio.com/docs/sendgrid" target="_blank">Twilio SendGrid API Guide</a> - Complete Twilio SendGrid API reference, including how to integrate it with your application.</li>
+      <li><a href="https://postmarkapp.com/developer" target="_blank">Postmark API Documentation</a> - Learn how to send transactional emails using Postmark's fast and reliable service.</li>
+      <li><a href="https://developers.sparkpost.com/" target="_blank">SparkPost API Documentation</a> - Get started with SparkPost's API for sending emails and tracking their performance.</li>
+    </ul>
+  </div>
+  
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2024 Jaison Reddy. All Rights Reserved.</p>
+    </footer>
+    
+    <!-- jQuery and Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  </body>
+</html>
